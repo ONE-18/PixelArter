@@ -1,0 +1,55 @@
+# PixelArter
+
+PixelArter es una herramienta en Python para convertir imágenes en arte estilo pixel art, permitiendo además reducir la cantidad de colores para lograr un efecto retro y estilizado.
+
+## Características
+
+- Convierte imágenes JPG o PNG en pixel art.
+- Permite ajustar el tamaño de la cuadrícula (nivel de pixelado).
+- Opción para limitar la cantidad de colores (cuantización).
+- Guarda el resultado en formato PNG (recomendado).
+
+## Ejemplo de uso
+
+### Imagen original
+
+![Imagen original](fallen.jpg)
+
+### Resultado en pixel art
+
+![Pixel art generado](fallen_pixel_art.png)
+
+## Instalación
+
+1. Clona este repositorio o descarga los archivos.
+2. Instala las dependencias necesarias (solo requiere Pillow):
+
+```sh
+pip install pillow
+```
+
+## Uso
+
+Desde la terminal, ejecuta:
+
+```sh
+python main.py <imagen_entrada> <imagen_salida> [--grid_size N] [--num_colors M]
+```
+
+- `<imagen_entrada>`: Ruta de la imagen original (JPG o PNG).
+- `<imagen_salida>`: Ruta donde se guardará la imagen procesada (PNG recomendado).
+- `--grid_size N`: Tamaño de la cuadrícula para el pixel art (por defecto: 64).
+- `--num_colors M`: Número máximo de colores en la imagen final (por defecto: 256).
+
+### Ejemplo
+
+```sh
+python main.py fallen.jpg fallen_pixel_art.png --grid_size 32 --num_colors 16
+```
+
+## Créditos
+
+- Imagen de ejemplo: "El ángel caído" de Alexandre Cabanel (1877), dominio público.
+- Autor del script: ONE-18
+
+---
